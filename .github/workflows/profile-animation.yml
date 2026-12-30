@@ -1,0 +1,56 @@
+
+name: Update Profile Animations
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Create directories
+        run: mkdir -p assets scripts
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/github-contribution-snake.gif?color_snake=58A6FF&color_dots=161b22,0e4429,006d32,26a641,39d353&color_background=0d1117
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install Pillow
+
+      - name: Generate animated streak
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_streak.py
+
+      - name: Commit generated animations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/*.gif
+
+          if git diff --cached --quiet; then
+            echo "No animation changes."
+          else
+            git commit -m "chore: update profile animations"
+            git push
+          fi
