@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # 👋 Hi, I'm Fairuzz
@@ -103,4 +102,3 @@ Hi! I'm **Fairuzz**, a Junior Software Engineer passionate about technology and 
 *Keep learning. Keep building. Keep growing.*
 
 </div>
-```
