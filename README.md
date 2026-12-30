@@ -1,142 +1,106 @@
-<h1 align="center">Hi 👋, I'm Fairuzz</h1>
+```markdown
+<div align="center">
 
-<h3 align="center">Junior Software Engineer</h3>
+# 👋 Hi, I'm Fairuzz
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=f4iruzzz&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+### Junior Software Engineer | Web Developer | Tech Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Exploring+Modern+Technologies" alt="Typing SVG" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=f4iruzzz&label=Profile%20Views&color=58A6FF&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hi! I'm **Fairuzz**, a Junior Software Engineer passionate about technology and software development.
+
+- 💻 Interested in building modern web applications.
+- 🚀 Exploring different technologies and development tools.
+- 🎮 Enjoy creating interactive projects and experimenting with 3D games.
+- 📚 Always learning and improving my programming skills.
+- 🎯 Focused on writing better code and building useful solutions.
+
+> "Turning ideas into code, and code into something meaningful."
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 🌐 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,python" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" width="48" height="48" alt="MariaDB"/>
+</p>
+
+### 📱 Mobile & Desktop Development
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,flutter,qt,reactnative" />
+</p>
+
+### 🚀 DevOps & Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,nginx" />
+</p>
+
+### 🎨 Design Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=figma" />
 </p>
 
 ---
 
-<h2 align="center">👨‍💻 About Me</h2>
+## 📊 GitHub Analytics
 
-<p align="center">
-  I'm a Junior Software Engineer who enjoys building, learning, and exploring modern technologies.
-</p>
+<div align="center">
 
----
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=f4iruzzz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
 
-<h2 align="center">🤝 Connect with Me</h2>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=f4iruzzz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-<p align="center">
-  <a href="https://instagram.com/al_fayruzzz" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="Instagram"
-      height="40"
-      width="40"
-    />
-  </a>
-</p>
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=f4iruzzz&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
-<h2 align="center">🛠️ Languages & Tools</h2>
+## 🌐 Let's Connect
 
-<h3 align="center">🎨 Frontend Development</h3>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind"
-    alt="Frontend Development"
-  />
-</p>
+<a href="https://instagram.com/al_fayruzzz">
+  <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 
-<br>
+<a href="https://github.com/f4iruzzz">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<h3 align="center">⚙️ Backend Development</h3>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=nodejs,php,python"
-    alt="Backend Development"
-  />
-</p>
-
-<br>
-
-<h3 align="center">🗄️ Databases</h3>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=mysql,postgres,sqlite"
-    alt="Databases"
-  />
-  &nbsp;
-  <img
-    src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg"
-    alt="MariaDB"
-    width="48"
-    height="48"
-  />
-</p>
-
-<br>
-
-<h3 align="center">📱 Mobile & Desktop Development</h3>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=androidstudio,flutter,qt"
-    alt="Mobile and Desktop Development"
-  />
-  &nbsp;
-  <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-    alt="React Native"
-    width="48"
-    height="48"
-  />
-</p>
-
-<br>
-
-<h3 align="center">🚀 DevOps & Development Tools</h3>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=git,docker,nginx"
-    alt="DevOps and Development Tools"
-  />
-</p>
-
-<br>
-
-<h3 align="center">🎨 Design Tools</h3>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=figma"
-    alt="Design Tools"
-  />
-</p>
+</div>
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+<div align="center">
 
-<p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=f4iruzzz&show_icons=true&theme=github_dark&hide_border=true"
-    alt="Fairuzz's GitHub Stats"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=f4iruzzz&layout=compact&theme=github_dark&hide_border=true"
-    alt="Top Languages"
-  />
-</p>
+### ✨ Thanks for stopping by!
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=f4iruzzz&theme=github-dark-blue&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
+*Keep learning. Keep building. Keep growing.*
 
----
-
-<p align="center">
-  Thanks for visiting my profile ✨
-</p>
+</div>
+```
